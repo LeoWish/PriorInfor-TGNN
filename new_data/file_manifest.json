@@ -1,0 +1,125 @@
+{
+  "chunk_limit_bytes": 1700000000,
+  "files": [
+    {
+      "group": "ABCD",
+      "sample_id": "MLJ2908131",
+      "original_file": "MLJ2908131_ABCD_end_1_1.raw",
+      "original_size": 3194791958,
+      "original_md5": "07783878cafe44f12534bd42ea0ecc43",
+      "parts": [
+        {
+          "file": "new_data__MLJ2908131_ABCD_end_1_1.raw.part01",
+          "size": 1700000000,
+          "sha256": ""
+        },
+        {
+          "file": "new_data__MLJ2908131_ABCD_end_1_1.raw.part02",
+          "size": 1494791958,
+          "sha256": ""
+        }
+      ]
+    },
+    {
+      "group": "ABCD",
+      "sample_id": "MLJ2908132",
+      "original_file": "MLJ2908132_ABCD_end_2_2.raw",
+      "original_size": 3224618950,
+      "original_md5": "08fd8374fbc77315c58d2e129ce88eaf",
+      "parts": [
+        {
+          "file": "new_data__MLJ2908132_ABCD_end_2_2.raw.part01",
+          "size": 1700000000,
+          "sha256": ""
+        },
+        {
+          "file": "new_data__MLJ2908132_ABCD_end_2_2.raw.part02",
+          "size": 1524618950,
+          "sha256": ""
+        }
+      ]
+    },
+    {
+      "group": "ABCD",
+      "sample_id": "MLJ2908133",
+      "original_file": "MLJ2908133_ABCD_end_3_3.raw",
+      "original_size": 3255530386,
+      "original_md5": "ea3ae0c5fe513b2786bc54a4ce5b7ab8",
+      "parts": [
+        {
+          "file": "new_data__MLJ2908133_ABCD_end_3_3.raw.part01",
+          "size": 1700000000,
+          "sha256": ""
+        },
+        {
+          "file": "new_data__MLJ2908133_ABCD_end_3_3.raw.part02",
+          "size": 1555530386,
+          "sha256": ""
+        }
+      ]
+    },
+    {
+      "group": "ABDE",
+      "sample_id": "MLJ2908137",
+      "original_file": "MLJ2908137_ABDE_end_1_7.raw",
+      "original_size": 3185968014,
+      "original_md5": "1852520ef2d71c0d715902b262332e17",
+      "parts": [
+        {
+          "file": "new_data__MLJ2908137_ABDE_end_1_7.raw.part01",
+          "size": 1700000000,
+          "sha256": ""
+        },
+        {
+          "file": "new_data__MLJ2908137_ABDE_end_1_7.raw.part02",
+          "size": 1485968014,
+          "sha256": ""
+        }
+      ]
+    },
+    {
+      "group": "ABDE",
+      "sample_id": "MLJ2908138",
+      "original_file": "MLJ2908138_ABDE_end_2_8.raw",
+      "original_size": 3214131600,
+      "original_md5": "29b93b17497dbeb49eec1a17e088cbc6",
+      "parts": [
+        {
+          "file": "new_data__MLJ2908138_ABDE_end_2_8.raw.part01",
+          "size": 1700000000,
+          "sha256": ""
+        },
+        {
+          "file": "new_data__MLJ2908138_ABDE_end_2_8.raw.part02",
+          "size": 1514131600,
+          "sha256": ""
+        }
+      ]
+    },
+    {
+      "group": "ABDE",
+      "sample_id": "MLJ2908139",
+      "original_file": "MLJ2908139_ABDE_end_3_9.raw",
+      "original_size": 3321845240,
+      "original_md5": "8ddd0422f7aa8f208706e075ebaabbfd",
+      "parts": [
+        {
+          "file": "new_data__MLJ2908139_ABDE_end_3_9.raw.part01",
+          "size": 1700000000,
+          "sha256": ""
+        },
+        {
+          "file": "new_data__MLJ2908139_ABDE_end_3_9.raw.part02",
+          "size": 1621845240,
+          "sha256": ""
+        }
+      ]
+    }
+  ],
+  "search_result": {
+    "file": "20261117_112425_sp_MJ20261029100_PP20261103637.sne",
+    "size": 183293312,
+    "md5": "2986d95d32044e6011bb0c80072a76a1",
+    "note": "Spectronaut search result covering all 9 raw files (ABCD/ABCE/ABDE); not split, contact data provider for the 6-sample subset"
+  }
+}
